@@ -139,6 +139,29 @@ IP addresses.
 These events may reflect legitimate password entry
 errors and require additional context.
 
+## MITRE ATT&CK Mapping
+
+The following observed authentication patterns were
+mapped to potential MITRE ATT&CK techniques associated
+with Credential Access.
+
+| Technique ID | Technique | Observed Evidence |
+|---|---|---|
+| [T1110.001](https://attack.mitre.org/techniques/T1110/001/) | Password Guessing | Eight consecutive administrator login failures at three-second intervals |
+| [T1110.003](https://attack.mitre.org/techniques/T1110/003/) | Password Spraying | Four different accounts targeted by a single source within 12 seconds |
+
+### Analyst Assessment
+
+The observed activity is consistent with potential
+credential-based attacks. Successful authentication
+following repeated failures increases the priority
+of the investigation.
+
+The available authentication logs cannot establish
+which passwords were attempted or confirm malicious
+intent. Additional evidence is required to validate
+these technique mappings.
+
 ## Security Recommendations
 
 - Enforce phishing-resistant multi-factor authentication.
