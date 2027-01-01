@@ -7,6 +7,24 @@
 ![Category](https://img.shields.io/badge/Category-Blue%20Team-blue)
 ![Data](https://img.shields.io/badge/Data-Synthetic-green)
 
+## Executive Summary
+
+Analyzed 25 synthetic authentication events and identified
+two suspicious source IP addresses responsible for 85.71%
+of all failed login attempts.
+
+The investigation identified eight consecutive administrator
+login failures followed by successful authentication within
+24 seconds, alongside a separate pattern consistent with
+potential password spraying.
+
+The investigation produced three evidence files, a formal
+incident report and recommendations for strengthening
+authentication and privileged access controls.
+
+**Investigation outcome:** Suspected privileged account
+compromise requiring further investigation.
+
 ## Project Overview
 
 This project simulates a cybersecurity investigation
