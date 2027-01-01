@@ -77,6 +77,50 @@ Multiple accounts were targeted within 12 seconds,
 suggesting possible password spraying. The available
 logs cannot establish whether the same password was used.
 
+## Severity Justification
+
+The incident was assigned a preliminary Critical severity
+rating based on the following risk factors:
+
+- Involvement of a privileged administrator account.
+- Eight consecutive authentication failures.
+- Consistent three-second intervals suggesting automation.
+- Successful authentication following repeated failures.
+- Potential exposure of sensitive organizational resources.
+
+The preliminary severity reflects the potential business
+impact of unauthorized administrative access.
+
+Final severity remains subject to account owner
+verification, additional telemetry and confirmation
+of unauthorized activity.
+
+## False-Positive Assessment
+
+Two isolated authentication failures were identified
+from internal IP addresses and subsequently followed
+by successful authentication.
+
+| Account | Source IP | Failed Login | Successful Login | Elapsed Time |
+|---|---|---|---|---|
+| mwilson | 192.168.1.12 | 08:05:21 | 08:05:49 | 28 seconds |
+| agarcia | 192.168.1.11 | 08:25:31 | 08:26:02 | 31 seconds |
+
+These events may represent legitimate password entry
+errors based on their isolated occurrence and subsequent
+successful authentication from the same source.
+
+### Analyst Recommendation
+
+Classify these events as lower priority pending
+additional verification.
+
+Review historical authentication patterns, device
+information and account ownership before determining
+whether the activity is benign.
+
+Internal IP addresses alone do not establish that
+authentication activity is trustworthy.
 ## Potential Business Impact
 
 - Unauthorized access to sensitive information
