@@ -83,6 +83,39 @@ successfully authenticate?
 | 192.168.1.12 | 1 | 7.14% |
 | 192.168.1.11 | 1 | 7.14% |
 
+## Incident Timeline
+
+The following diagram illustrates the chronological
+sequence of selected authentication events observed
+on January 1, 2027.
+
+```mermaid
+flowchart TD
+    A["08:10:33 - Internal admin login"] --> B["08:15:01 - First suspicious admin failure"]
+    B --> C["08:15:22 - Eighth consecutive failure"]
+    C --> D["08:15:25 - Successful admin login"]
+    D --> E["08:30:11 - 08:30:23 - Four accounts targeted"]
+
+    style A fill:#166534,color:#ffffff
+    style B fill:#92400e,color:#ffffff
+    style C fill:#92400e,color:#ffffff
+    style D fill:#991b1b,color:#ffffff
+    style E fill:#92400e,color:#ffffff
+```
+
+### Timeline Analysis
+
+- Eight consecutive failed administrator login attempts
+  occurred within 21 seconds.
+- Successful authentication occurred three seconds
+  after the final failed attempt.
+- A separate source targeted four accounts within
+  12 seconds approximately 15 minutes later.
+
+The timeline represents chronological observations.
+A relationship between the two suspicious sources
+has not been established.
+
 ## Technical Analysis
 
 ### 1. Identify Failed Authentication Events
